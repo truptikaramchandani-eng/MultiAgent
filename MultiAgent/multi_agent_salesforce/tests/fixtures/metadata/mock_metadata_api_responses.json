@@ -1,0 +1,232 @@
+{
+  "ValidationRule": [
+    {
+      "fullName": "Account.Valid_Industry",
+      "active": true,
+      "description": "Ensures industry field is populated for enterprise accounts",
+      "errorConditionFormula": "AND(Type = 'Enterprise', ISBLANK(Industry))",
+      "errorMessage": "Industry is required for Enterprise accounts",
+      "errorDisplayField": "Industry"
+    },
+    {
+      "fullName": "Contact.Email_Required",
+      "active": true,
+      "description": "Email is required for all contacts",
+      "errorConditionFormula": "ISBLANK(Email)",
+      "errorMessage": "Email address is required",
+      "errorDisplayField": "Email"
+    },
+    {
+      "fullName": "Opportunity.Amount_Positive",
+      "active": true,
+      "description": "Opportunity amount must be positive",
+      "errorConditionFormula": "Amount <= 0",
+      "errorMessage": "Opportunity amount must be greater than zero",
+      "errorDisplayField": "Amount"
+    }
+  ],
+  "WorkflowRule": [
+    {
+      "fullName": "Account.Update_Rating",
+      "active": true,
+      "description": "Updates account rating based on annual revenue",
+      "triggerType": "onCreateOrTriggeringUpdate",
+      "formula": "AnnualRevenue > 1000000"
+    },
+    {
+      "fullName": "Contact.Send_Welcome_Email",
+      "active": true,
+      "description": "Sends welcome email to new contacts",
+      "triggerType": "onCreateOnly",
+      "formula": "NOT(ISBLANK(Email))"
+    },
+    {
+      "fullName": "Opportunity.Notify_Manager",
+      "active": false,
+      "description": "Notifies manager when opportunity reaches certain stage",
+      "triggerType": "onCreateOrTriggeringUpdate",
+      "formula": "ISPICKVAL(StageName, 'Proposal/Price Quote')"
+    }
+  ],
+  "CustomLabel": [
+    {
+      "fullName": "Welcome_Message",
+      "value": "Welcome to our Salesforce org!",
+      "language": "en_US",
+      "protected": false,
+      "shortDescription": "Welcome message for new users",
+      "categories": "UI"
+    },
+    {
+      "fullName": "Error_Invalid_Data",
+      "value": "The data you entered is invalid. Please check and try again.",
+      "language": "en_US",
+      "protected": false,
+      "shortDescription": "Generic error message for invalid data",
+      "categories": "Error"
+    },
+    {
+      "fullName": "Success_Record_Saved",
+      "value": "Record saved successfully!",
+      "language": "en_US",
+      "protected": false,
+      "shortDescription": "Success message for record save",
+      "categories": "Success"
+    }
+  ],
+  "EmailTemplate": [
+    {
+      "fullName": "Account_Welcome",
+      "name": "Account Welcome Email",
+      "description": "Welcome email template for new accounts",
+      "subject": "Welcome to our services!",
+      "type": "text",
+      "available": true,
+      "encodingKey": "UTF-8",
+      "style": "none"
+    },
+    {
+      "fullName": "Opportunity_Follow_Up",
+      "name": "Opportunity Follow Up",
+      "description": "Follow up email for opportunities",
+      "subject": "Following up on your opportunity",
+      "type": "html",
+      "available": true,
+      "encodingKey": "UTF-8",
+      "style": "freeForm"
+    },
+    {
+      "fullName": "Case_Resolution",
+      "name": "Case Resolution Notification",
+      "description": "Notification when case is resolved",
+      "subject": "Your case has been resolved",
+      "type": "html",
+      "available": true,
+      "encodingKey": "UTF-8",
+      "style": "freeForm"
+    }
+  ],
+  "StaticResource": [
+    {
+      "fullName": "CompanyLogo",
+      "description": "Company logo for branding",
+      "contentType": "image/png",
+      "cacheControl": "Public"
+    },
+    {
+      "fullName": "CustomCSS",
+      "description": "Custom CSS styles for Lightning components",
+      "contentType": "text/css",
+      "cacheControl": "Private"
+    },
+    {
+      "fullName": "ChartJS",
+      "description": "Chart.js library for data visualization",
+      "contentType": "application/zip",
+      "cacheControl": "Public"
+    }
+  ],
+  "CustomApplication": [
+    {
+      "fullName": "Sales_Management",
+      "label": "Sales Management",
+      "description": "Application for managing sales processes",
+      "isNavAutoTempTabsDisabled": false,
+      "isNavPersonalizationDisabled": false,
+      "navType": "Standard"
+    },
+    {
+      "fullName": "Customer_Service",
+      "label": "Customer Service",
+      "description": "Application for customer service operations",
+      "isNavAutoTempTabsDisabled": false,
+      "isNavPersonalizationDisabled": false,
+      "navType": "Console"
+    },
+    {
+      "fullName": "Marketing_Hub",
+      "label": "Marketing Hub",
+      "description": "Marketing automation and campaign management",
+      "isNavAutoTempTabsDisabled": true,
+      "isNavPersonalizationDisabled": false,
+      "navType": "Standard"
+    }
+  ],
+  "CustomTab": [
+    {
+      "fullName": "Product_Catalog",
+      "label": "Product Catalog",
+      "description": "Tab for product catalog management",
+      "motif": "Custom70: Handsaw"
+    },
+    {
+      "fullName": "Training_Materials",
+      "label": "Training Materials",
+      "description": "Access to training resources",
+      "motif": "Custom80: Graduation Cap"
+    },
+    {
+      "fullName": "Analytics_Dashboard",
+      "label": "Analytics Dashboard",
+      "description": "Business analytics and reporting",
+      "motif": "Custom90: Chart"
+    }
+  ],
+  "Queue": [
+    {
+      "fullName": "Sales_Queue",
+      "name": "Sales Team Queue",
+      "email": "sales-queue@company.com",
+      "doesSendEmailToMembers": true
+    },
+    {
+      "fullName": "Support_Queue",
+      "name": "Customer Support Queue",
+      "email": "support-queue@company.com",
+      "doesSendEmailToMembers": true
+    },
+    {
+      "fullName": "Marketing_Queue",
+      "name": "Marketing Team Queue",
+      "email": "marketing-queue@company.com",
+      "doesSendEmailToMembers": false
+    }
+  ],
+  "PermissionSet": [
+    {
+      "fullName": "Advanced_User_Permissions",
+      "label": "Advanced User Permissions",
+      "description": "Additional permissions for advanced users",
+      "hasActivationRequired": false
+    },
+    {
+      "fullName": "API_Access_Permissions",
+      "label": "API Access Permissions",
+      "description": "Permissions for API access and integration",
+      "hasActivationRequired": true
+    },
+    {
+      "fullName": "Report_Builder_Permissions",
+      "label": "Report Builder Permissions",
+      "description": "Permissions for creating and managing reports",
+      "hasActivationRequired": false
+    }
+  ],
+  "Profile": [
+    {
+      "fullName": "Sales_Manager",
+      "description": "Profile for sales managers",
+      "userLicense": "Salesforce"
+    },
+    {
+      "fullName": "Customer_Service_Rep",
+      "description": "Profile for customer service representatives",
+      "userLicense": "Salesforce"
+    },
+    {
+      "fullName": "Marketing_User",
+      "description": "Profile for marketing team members",
+      "userLicense": "Salesforce Platform"
+    }
+  ]
+}

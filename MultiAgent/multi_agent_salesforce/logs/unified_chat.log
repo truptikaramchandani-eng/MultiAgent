@@ -1,0 +1,1645 @@
+2026-04-28 15:49:30,067 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:49:30,068 INFO chat.app - Creating new database: data/chat_history.db
+2026-04-28 15:49:30,125 INFO chat.storage - Database schema created successfully
+2026-04-28 15:49:30,125 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:49:30,126 INFO chat.storage - Database connection closed
+2026-04-28 15:49:30,126 INFO chat.app - Database initialized successfully
+2026-04-28 15:49:30,136 INFO chat.storage - Database schema created successfully
+2026-04-28 15:49:30,137 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:49:30,138 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:49:30,138 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:49:30,138 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:49:30,139 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:49:30,139 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:49:30,139 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:49:30,139 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:49:30,139 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:49:30,139 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:49:30,139 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:49:30,139 INFO chat.app - QueryRouter initialized
+2026-04-28 15:49:30,140 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:49:30,140 INFO chat.app - ChatInterface initialized
+2026-04-28 15:49:30,140 INFO chat.app - Application initialization complete
+2026-04-28 15:49:30,145 INFO chat.session_manager - Loaded 0 sessions for org: default
+2026-04-28 15:50:06,220 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:50:06,221 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:50:06,233 INFO chat.storage - Database schema created successfully
+2026-04-28 15:50:06,234 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:50:06,234 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:50:06,235 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:50:06,235 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:50:06,235 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:50:06,235 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:50:06,235 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:50:06,235 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:50:06,235 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:50:06,236 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:50:06,236 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:50:06,236 INFO chat.app - QueryRouter initialized
+2026-04-28 15:50:06,237 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:50:06,237 INFO chat.app - ChatInterface initialized
+2026-04-28 15:50:06,237 INFO chat.app - Application initialization complete
+2026-04-28 15:50:06,253 INFO chat.session_manager - Loaded 0 sessions for org: default
+2026-04-28 15:50:12,937 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:50:12,938 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:50:12,947 INFO chat.storage - Database schema created successfully
+2026-04-28 15:50:12,947 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:50:12,947 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:50:12,947 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:50:12,948 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:50:12,948 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:50:12,948 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:50:12,949 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:50:12,949 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:50:12,949 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:50:12,950 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:50:12,950 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:50:12,950 INFO chat.app - QueryRouter initialized
+2026-04-28 15:50:12,950 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:50:12,951 INFO chat.app - ChatInterface initialized
+2026-04-28 15:50:12,951 INFO chat.app - Application initialization complete
+2026-04-28 15:50:12,971 INFO chat.session_manager - Created session: 387ad8bc-a8b3-4cbb-a59f-56f9d8b483a9 for org: default
+2026-04-28 15:50:13,238 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:50:13,238 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:50:13,245 INFO chat.storage - Database schema created successfully
+2026-04-28 15:50:13,245 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:50:13,245 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:50:13,245 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:50:13,245 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:50:13,245 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:50:13,245 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:50:13,245 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:50:13,245 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:50:13,246 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:50:13,246 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:50:13,246 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:50:13,246 INFO chat.app - QueryRouter initialized
+2026-04-28 15:50:13,246 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:50:13,246 INFO chat.app - ChatInterface initialized
+2026-04-28 15:50:13,246 INFO chat.app - Application initialization complete
+2026-04-28 15:50:13,251 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:50:37,204 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:50:37,207 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:50:37,219 INFO chat.storage - Database schema created successfully
+2026-04-28 15:50:37,220 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:50:37,220 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:50:37,220 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:50:37,220 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:50:37,220 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:50:37,221 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:50:37,221 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:50:37,221 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:50:37,221 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:50:37,221 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:50:37,221 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:50:37,221 INFO chat.app - QueryRouter initialized
+2026-04-28 15:50:37,222 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:50:37,222 INFO chat.app - ChatInterface initialized
+2026-04-28 15:50:37,222 INFO chat.app - Application initialization complete
+2026-04-28 15:50:37,229 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:51:25,713 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:51:25,714 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:51:25,728 INFO chat.storage - Database schema created successfully
+2026-04-28 15:51:25,728 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:51:25,729 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:51:25,729 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:51:25,729 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:51:25,729 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:51:25,730 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:51:25,730 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:51:25,730 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:51:25,730 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:51:25,730 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:51:25,730 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:51:25,731 INFO chat.app - QueryRouter initialized
+2026-04-28 15:51:25,732 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:51:25,732 INFO chat.app - ChatInterface initialized
+2026-04-28 15:51:25,732 INFO chat.app - Application initialization complete
+2026-04-28 15:51:25,738 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:51:44,777 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:51:44,778 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:51:44,793 INFO chat.storage - Database schema created successfully
+2026-04-28 15:51:44,793 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:51:44,794 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:51:44,794 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:51:44,794 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:51:44,794 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:51:44,794 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:51:44,794 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:51:44,795 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:51:44,795 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:51:44,795 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:51:44,795 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:51:44,795 INFO chat.app - QueryRouter initialized
+2026-04-28 15:51:44,795 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:51:44,795 INFO chat.app - ChatInterface initialized
+2026-04-28 15:51:44,795 INFO chat.app - Application initialization complete
+2026-04-28 15:51:44,805 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:51:45,478 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:51:45,479 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:51:45,488 INFO chat.storage - Database schema created successfully
+2026-04-28 15:51:45,488 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:51:45,488 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:51:45,489 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:51:45,489 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:51:45,489 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:51:45,489 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:51:45,489 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:51:45,489 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:51:45,489 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:51:45,489 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:51:45,489 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:51:45,489 INFO chat.app - QueryRouter initialized
+2026-04-28 15:51:45,489 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:51:45,490 INFO chat.app - ChatInterface initialized
+2026-04-28 15:51:45,490 INFO chat.app - Application initialization complete
+2026-04-28 15:51:45,496 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:52:04,309 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:04,310 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:04,321 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:04,321 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:04,321 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:04,321 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:04,321 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:04,322 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:04,322 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:04,322 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:04,322 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:04,322 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:04,322 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:04,322 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:04,322 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:04,322 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:04,322 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:04,322 INFO chat.app - Application initialization complete
+2026-04-28 15:52:04,327 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:52:04,698 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:04,699 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:04,706 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:04,706 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:04,706 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:04,706 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:04,706 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:04,706 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:04,706 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:04,706 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:04,706 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:04,707 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:04,707 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:04,707 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:04,707 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:04,707 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:04,707 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:04,707 INFO chat.app - Application initialization complete
+2026-04-28 15:52:04,713 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:52:12,429 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:12,431 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:12,446 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:12,447 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:12,447 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:12,447 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:12,447 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:12,447 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:12,447 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:12,447 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:12,448 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:12,448 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:12,448 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:12,448 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:12,448 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:12,448 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:12,448 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:12,448 INFO chat.app - Application initialization complete
+2026-04-28 15:52:12,454 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:52:13,012 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:13,015 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:13,024 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:13,025 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:13,026 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:13,027 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:13,027 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:13,027 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:13,027 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:13,027 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:13,027 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:13,027 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:13,027 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:13,027 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:13,028 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:13,028 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:13,028 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:13,028 INFO chat.app - Application initialization complete
+2026-04-28 15:52:13,036 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:52:19,684 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:19,685 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:19,694 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:19,695 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:19,695 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:19,695 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:19,695 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:19,695 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:19,695 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:19,696 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:19,696 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:19,696 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:19,696 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:19,696 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:19,696 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:19,696 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:19,696 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:19,696 INFO chat.app - Application initialization complete
+2026-04-28 15:52:19,704 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:52:20,231 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:20,231 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:20,238 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:20,238 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:20,238 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:20,238 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:20,238 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:20,238 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:20,238 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:20,238 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:20,238 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:20,239 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:20,239 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:20,239 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:20,239 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:20,239 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:20,239 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:20,239 INFO chat.app - Application initialization complete
+2026-04-28 15:52:20,243 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:52:22,827 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:22,828 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:22,844 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:22,844 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:22,844 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:22,845 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:22,845 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:22,845 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:22,845 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:22,845 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:22,846 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:22,846 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:22,846 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:22,846 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:22,846 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:22,846 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:22,846 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:22,847 INFO chat.app - Application initialization complete
+2026-04-28 15:52:22,855 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:52:23,358 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:23,358 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:23,367 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:23,367 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:23,367 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:23,368 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:23,368 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:23,368 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:23,368 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:23,368 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:23,368 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:23,368 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:23,368 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:23,368 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:23,368 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:23,368 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:23,368 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:23,369 INFO chat.app - Application initialization complete
+2026-04-28 15:52:23,375 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:52:33,617 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:33,618 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:33,626 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:33,626 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:33,626 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:33,626 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:33,626 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:33,626 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:33,626 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:33,626 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:33,626 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:33,627 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:33,627 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:33,627 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:33,627 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:33,627 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:33,627 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:33,627 INFO chat.app - Application initialization complete
+2026-04-28 15:52:33,630 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:52:34,154 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:34,155 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:34,164 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:34,165 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:34,165 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:34,165 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:34,165 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:34,165 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:34,165 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:34,165 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:34,165 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:34,165 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:34,166 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:34,166 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:34,166 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:34,166 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:34,166 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:34,166 INFO chat.app - Application initialization complete
+2026-04-28 15:52:34,172 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:52:37,810 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:37,811 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:37,823 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:37,824 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:37,824 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:37,824 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:37,824 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:37,824 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:37,824 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:37,824 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:37,824 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:37,825 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:37,825 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:37,825 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:37,826 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:37,826 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:37,826 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:37,826 INFO chat.app - Application initialization complete
+2026-04-28 15:52:37,831 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:52:38,369 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:38,371 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:38,378 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:38,378 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:38,378 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:38,379 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:38,379 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:38,379 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:38,379 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:38,379 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:38,379 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:38,379 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:38,379 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:38,379 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:38,379 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:38,379 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:38,379 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:38,380 INFO chat.app - Application initialization complete
+2026-04-28 15:52:38,385 INFO chat.session_manager - Loaded 1 sessions for org: default
+2026-04-28 15:52:38,971 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:38,971 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:38,981 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:38,981 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:38,981 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:38,982 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:38,982 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:38,982 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:38,982 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:38,982 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:38,982 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:38,982 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:38,982 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:38,982 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:38,982 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:38,983 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:38,983 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:38,983 INFO chat.app - Application initialization complete
+2026-04-28 15:52:39,003 INFO chat.session_manager - Created session: 7c4d6cf9-9e14-45c7-b3a6-2a57c076b2a3 for org: default
+2026-04-28 15:52:39,580 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:39,581 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:39,591 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:39,591 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:39,591 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:39,592 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:39,592 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:39,592 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:39,592 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:39,592 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:39,592 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:39,592 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:39,592 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:39,592 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:39,592 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:39,593 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:39,593 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:39,593 INFO chat.app - Application initialization complete
+2026-04-28 15:52:39,598 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:52:44,976 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:44,976 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:44,987 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:44,988 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:44,988 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:44,988 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:44,988 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:44,988 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:44,988 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:44,988 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:44,988 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:44,988 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:44,988 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:44,988 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:44,989 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:44,989 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:44,989 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:44,989 INFO chat.app - Application initialization complete
+2026-04-28 15:52:44,994 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:52:45,507 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:45,508 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:45,518 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:45,519 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:45,520 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:45,521 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:45,521 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:45,521 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:45,521 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:45,521 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:45,521 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:45,521 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:45,522 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:45,522 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:45,522 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:45,522 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:45,522 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:46,041 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:46,042 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:46,042 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:46,043 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:46,043 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:46,043 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:46,043 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:46,044 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:46,044 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:46,044 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:46,044 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:46,044 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:46,044 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:46,044 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:46,044 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:46,044 INFO chat.app - Application initialization complete
+2026-04-28 15:52:46,051 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:52:46,548 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:46,550 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:46,559 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:46,560 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:46,562 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:46,563 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:46,563 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:46,564 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:46,565 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:46,565 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:46,565 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:46,565 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:46,565 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:46,566 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:46,567 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:46,567 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:46,568 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:46,936 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:46,937 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:46,938 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:46,938 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:46,939 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:46,939 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:46,940 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:46,940 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:46,941 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:46,941 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:46,941 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:46,941 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:46,942 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:46,942 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:46,942 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:47,245 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:47,245 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:47,245 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:47,245 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:47,245 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:47,246 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:47,246 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:47,246 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:47,246 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:47,246 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:47,246 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:47,246 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:47,246 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:47,246 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:47,246 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:47,246 INFO chat.app - Application initialization complete
+2026-04-28 15:52:47,251 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:52:49,810 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:52:49,810 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:52:49,819 INFO chat.storage - Database schema created successfully
+2026-04-28 15:52:49,819 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:52:49,820 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:52:49,820 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:52:49,820 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:52:49,820 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:52:49,820 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:52:49,820 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:52:49,820 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:52:49,820 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:52:49,820 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:52:49,820 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:52:49,821 INFO chat.app - QueryRouter initialized
+2026-04-28 15:52:49,821 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:52:49,821 INFO chat.app - ChatInterface initialized
+2026-04-28 15:52:49,821 INFO chat.app - Application initialization complete
+2026-04-28 15:52:49,826 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:53:05,391 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:53:05,392 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:53:05,404 INFO chat.storage - Database schema created successfully
+2026-04-28 15:53:05,404 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:53:05,404 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:53:05,404 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:53:05,405 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:53:05,405 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:53:05,405 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:53:05,405 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:53:05,405 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:53:05,405 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:53:05,405 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:53:05,405 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:53:05,405 INFO chat.app - QueryRouter initialized
+2026-04-28 15:53:05,405 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:53:05,406 INFO chat.app - ChatInterface initialized
+2026-04-28 15:53:05,406 INFO chat.app - Application initialization complete
+2026-04-28 15:53:05,414 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:53:05,986 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:53:05,987 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:53:06,001 INFO chat.storage - Database schema created successfully
+2026-04-28 15:53:06,001 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:53:06,001 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:53:06,002 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:53:06,002 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:53:06,002 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:53:06,002 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:53:06,002 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:53:06,002 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:53:06,002 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:53:06,002 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:53:06,002 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:53:06,002 INFO chat.app - QueryRouter initialized
+2026-04-28 15:53:06,003 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:53:06,003 INFO chat.app - ChatInterface initialized
+2026-04-28 15:53:06,003 INFO chat.app - Application initialization complete
+2026-04-28 15:53:06,007 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:53:59,926 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:53:59,926 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:53:59,949 INFO chat.storage - Database schema created successfully
+2026-04-28 15:53:59,950 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:53:59,950 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:53:59,951 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:53:59,951 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:53:59,951 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:53:59,952 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:53:59,952 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:53:59,952 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:53:59,952 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:53:59,952 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:53:59,953 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:53:59,953 INFO chat.app - QueryRouter initialized
+2026-04-28 15:53:59,953 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:53:59,953 INFO chat.app - ChatInterface initialized
+2026-04-28 15:53:59,953 INFO chat.app - Application initialization complete
+2026-04-28 15:53:59,962 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:54:00,523 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:54:00,524 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:54:00,531 INFO chat.storage - Database schema created successfully
+2026-04-28 15:54:00,531 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:54:00,531 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:54:00,532 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:54:00,532 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:54:00,532 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:54:00,532 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:54:00,532 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:54:00,532 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:54:00,532 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:54:00,532 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:54:00,532 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:54:00,532 INFO chat.app - QueryRouter initialized
+2026-04-28 15:54:00,533 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:54:00,533 INFO chat.app - ChatInterface initialized
+2026-04-28 15:54:00,533 INFO chat.app - Application initialization complete
+2026-04-28 15:54:00,537 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:54:03,492 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:54:03,493 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:54:03,506 INFO chat.storage - Database schema created successfully
+2026-04-28 15:54:03,506 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:54:03,506 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:54:03,507 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:54:03,507 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:54:03,507 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:54:03,508 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:54:03,508 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:54:03,508 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:54:03,508 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:54:03,508 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:54:03,508 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:54:03,508 INFO chat.app - QueryRouter initialized
+2026-04-28 15:54:03,508 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:54:03,508 INFO chat.app - ChatInterface initialized
+2026-04-28 15:54:03,508 INFO chat.app - Application initialization complete
+2026-04-28 15:54:03,517 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:54:03,926 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:54:03,926 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:54:03,934 INFO chat.storage - Database schema created successfully
+2026-04-28 15:54:03,934 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:54:03,935 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:54:03,935 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:54:03,935 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:54:03,935 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:54:03,935 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:54:03,935 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:54:03,935 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:54:03,935 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:54:03,935 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:54:03,935 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:54:03,935 INFO chat.app - QueryRouter initialized
+2026-04-28 15:54:03,936 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:54:03,936 INFO chat.app - ChatInterface initialized
+2026-04-28 15:54:03,936 INFO chat.app - Application initialization complete
+2026-04-28 15:54:03,940 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:54:06,021 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:54:06,021 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:54:06,035 INFO chat.storage - Database schema created successfully
+2026-04-28 15:54:06,035 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:54:06,035 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:54:06,036 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:54:06,037 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:54:06,037 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:54:06,037 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:54:06,037 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:54:06,037 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:54:06,037 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:54:06,037 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:54:06,037 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:54:06,037 INFO chat.app - QueryRouter initialized
+2026-04-28 15:54:06,037 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:54:06,038 INFO chat.app - ChatInterface initialized
+2026-04-28 15:54:06,038 INFO chat.app - Application initialization complete
+2026-04-28 15:54:06,044 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:54:06,455 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:54:06,456 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:54:06,466 INFO chat.storage - Database schema created successfully
+2026-04-28 15:54:06,466 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:54:06,466 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:54:06,467 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:54:06,467 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:54:06,467 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:54:06,467 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:54:06,467 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:54:06,467 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:54:06,467 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:54:06,467 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:54:06,467 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:54:06,468 INFO chat.app - QueryRouter initialized
+2026-04-28 15:54:06,468 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:54:06,468 INFO chat.app - ChatInterface initialized
+2026-04-28 15:54:06,468 INFO chat.app - Application initialization complete
+2026-04-28 15:54:06,473 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:55:37,388 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:55:37,390 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:55:37,412 INFO chat.storage - Database schema created successfully
+2026-04-28 15:55:37,412 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:55:37,412 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:55:37,413 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:55:37,413 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:55:37,413 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:55:37,413 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:55:37,413 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:55:37,413 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:55:37,413 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:55:37,413 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:55:37,413 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:55:37,413 INFO chat.app - QueryRouter initialized
+2026-04-28 15:55:37,414 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:55:37,414 INFO chat.app - ChatInterface initialized
+2026-04-28 15:55:37,414 INFO chat.app - Application initialization complete
+2026-04-28 15:55:37,623 INFO chat.session_manager - Loaded 2 sessions for org: default
+2026-04-28 15:56:11,232 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:56:11,232 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:56:11,238 INFO chat.storage - Database schema created successfully
+2026-04-28 15:56:11,238 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:56:11,238 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:56:11,239 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:56:11,239 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:56:11,239 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:56:11,239 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:56:11,239 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:56:11,239 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:56:11,239 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:56:11,239 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:56:11,239 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:56:11,239 INFO chat.app - QueryRouter initialized
+2026-04-28 15:56:11,239 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:56:11,239 INFO chat.app - ChatInterface initialized
+2026-04-28 15:56:11,239 INFO chat.app - Application initialization complete
+2026-04-28 15:56:11,258 INFO chat.session_manager - Created session: 81ab488f-6c00-4b1a-be4c-12ecfdf14438 for org: default
+2026-04-28 15:56:11,521 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:56:11,521 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:56:11,530 INFO chat.storage - Database schema created successfully
+2026-04-28 15:56:11,530 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:56:11,531 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:56:11,531 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:56:11,531 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:56:11,531 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:56:11,531 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:56:11,531 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:56:11,531 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:56:11,531 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:56:11,531 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:56:11,531 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:56:11,531 INFO chat.app - QueryRouter initialized
+2026-04-28 15:56:11,532 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:56:11,532 INFO chat.app - ChatInterface initialized
+2026-04-28 15:56:11,532 INFO chat.app - Application initialization complete
+2026-04-28 15:56:11,535 INFO chat.session_manager - Loaded 3 sessions for org: default
+2026-04-28 15:56:52,650 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:56:52,651 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:56:52,657 INFO chat.storage - Database schema created successfully
+2026-04-28 15:56:52,658 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:56:52,658 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:56:52,658 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:56:52,658 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:56:52,658 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:56:52,658 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:56:52,658 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:56:52,659 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:56:52,659 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:56:52,659 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:56:52,659 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:56:52,659 INFO chat.app - QueryRouter initialized
+2026-04-28 15:56:52,659 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:56:52,659 INFO chat.app - ChatInterface initialized
+2026-04-28 15:56:52,659 INFO chat.app - Application initialization complete
+2026-04-28 15:56:52,664 INFO chat.session_manager - Loaded 3 sessions for org: default
+2026-04-28 15:56:52,976 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:56:52,977 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:56:52,981 INFO chat.storage - Database schema created successfully
+2026-04-28 15:56:52,982 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:56:52,982 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:56:52,982 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:56:52,982 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:56:52,982 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:56:52,982 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:56:52,982 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:56:52,982 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:56:52,982 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:56:52,982 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:56:52,982 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:56:52,982 INFO chat.app - QueryRouter initialized
+2026-04-28 15:56:52,982 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:56:52,982 INFO chat.app - ChatInterface initialized
+2026-04-28 15:56:52,982 INFO chat.app - Application initialization complete
+2026-04-28 15:56:52,985 INFO chat.session_manager - Loaded 3 sessions for org: default
+2026-04-28 15:57:05,246 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:57:05,246 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:57:05,251 INFO chat.storage - Database schema created successfully
+2026-04-28 15:57:05,252 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:57:05,252 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:57:05,252 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:57:05,252 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:57:05,252 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:57:05,252 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:57:05,252 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:57:05,252 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:57:05,252 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:57:05,252 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:57:05,252 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:57:05,252 INFO chat.app - QueryRouter initialized
+2026-04-28 15:57:05,252 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:57:05,252 INFO chat.app - ChatInterface initialized
+2026-04-28 15:57:05,252 INFO chat.app - Application initialization complete
+2026-04-28 15:57:05,255 INFO chat.session_manager - Loaded 3 sessions for org: default
+2026-04-28 15:57:09,981 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:57:09,982 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:57:09,988 INFO chat.storage - Database schema created successfully
+2026-04-28 15:57:09,988 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:57:09,988 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:57:09,988 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:57:09,988 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:57:09,988 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:57:09,988 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:57:09,988 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:57:09,988 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:57:09,988 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:57:09,988 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:57:09,988 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:57:09,988 INFO chat.app - QueryRouter initialized
+2026-04-28 15:57:09,988 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:57:09,989 INFO chat.app - ChatInterface initialized
+2026-04-28 15:57:09,989 INFO chat.app - Application initialization complete
+2026-04-28 15:57:09,992 INFO chat.session_manager - Loaded 3 sessions for org: default
+2026-04-28 15:57:12,421 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:57:12,421 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:57:12,429 INFO chat.storage - Database schema created successfully
+2026-04-28 15:57:12,429 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:57:12,429 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:57:12,430 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:57:12,430 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:57:12,430 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:57:12,430 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:57:12,430 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:57:12,430 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:57:12,430 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:57:12,430 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:57:12,430 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:57:12,430 INFO chat.app - QueryRouter initialized
+2026-04-28 15:57:12,430 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:57:12,430 INFO chat.app - ChatInterface initialized
+2026-04-28 15:57:12,430 INFO chat.app - Application initialization complete
+2026-04-28 15:57:12,435 INFO chat.session_manager - Loaded 3 sessions for org: default
+2026-04-28 15:57:12,801 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:57:12,801 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:57:12,806 INFO chat.storage - Database schema created successfully
+2026-04-28 15:57:12,806 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:57:12,806 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:57:12,807 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:57:12,807 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:57:12,807 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:57:12,807 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:57:12,807 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:57:12,807 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:57:12,807 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:57:12,807 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:57:12,808 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:57:12,808 INFO chat.app - QueryRouter initialized
+2026-04-28 15:57:12,808 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:57:12,808 INFO chat.app - ChatInterface initialized
+2026-04-28 15:57:12,808 INFO chat.app - Application initialization complete
+2026-04-28 15:57:12,811 INFO chat.session_manager - Loaded 3 sessions for org: default
+2026-04-28 15:57:21,490 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:57:21,490 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:57:21,496 INFO chat.storage - Database schema created successfully
+2026-04-28 15:57:21,496 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:57:21,496 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:57:21,496 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:57:21,497 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:57:21,497 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:57:21,497 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:57:21,497 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:57:21,497 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:57:21,497 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:57:21,497 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:57:21,497 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:57:21,497 INFO chat.app - QueryRouter initialized
+2026-04-28 15:57:21,497 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:57:21,497 INFO chat.app - ChatInterface initialized
+2026-04-28 15:57:21,497 INFO chat.app - Application initialization complete
+2026-04-28 15:57:21,499 INFO chat.session_manager - Loaded 3 sessions for org: default
+2026-04-28 15:57:21,831 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 15:57:21,832 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 15:57:21,839 INFO chat.storage - Database schema created successfully
+2026-04-28 15:57:21,839 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 15:57:21,839 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 15:57:21,839 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 15:57:21,839 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 15:57:21,839 INFO chat.app - ChatSessionManager initialized
+2026-04-28 15:57:21,839 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 15:57:21,840 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 15:57:21,840 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 15:57:21,840 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 15:57:21,840 INFO chat.app - Initialized 4 handlers
+2026-04-28 15:57:21,840 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 15:57:21,840 INFO chat.app - QueryRouter initialized
+2026-04-28 15:57:21,840 INFO chat.interface - ChatInterface initialized
+2026-04-28 15:57:21,840 INFO chat.app - ChatInterface initialized
+2026-04-28 15:57:21,840 INFO chat.app - Application initialization complete
+2026-04-28 15:57:21,843 INFO chat.session_manager - Loaded 3 sessions for org: default
+2026-04-28 16:02:00,276 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:02:00,277 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:02:00,295 INFO chat.storage - Database schema created successfully
+2026-04-28 16:02:00,295 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:02:00,295 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:02:00,295 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:02:00,295 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:02:00,295 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:02:00,295 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:02:00,295 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:02:00,296 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:02:00,296 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:02:00,296 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:02:00,296 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:02:00,296 INFO chat.app - QueryRouter initialized
+2026-04-28 16:02:00,296 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:02:00,297 INFO chat.app - ChatInterface initialized
+2026-04-28 16:02:00,297 INFO chat.app - Application initialization complete
+2026-04-28 16:02:00,306 INFO chat.session_manager - Loaded 3 sessions for org: default
+2026-04-28 16:03:29,519 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:03:29,520 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:03:29,538 INFO chat.storage - Database schema created successfully
+2026-04-28 16:03:29,538 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:03:29,538 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:03:29,539 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:03:29,539 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:03:29,539 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:03:29,539 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:03:29,539 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:03:29,539 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:03:29,539 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:03:29,539 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:03:29,539 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:03:29,539 INFO chat.app - QueryRouter initialized
+2026-04-28 16:03:29,540 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:03:29,540 INFO chat.app - ChatInterface initialized
+2026-04-28 16:03:29,540 INFO chat.app - Application initialization complete
+2026-04-28 16:03:29,752 INFO chat.session_manager - Loaded 3 sessions for org: default
+2026-04-28 16:03:41,267 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:03:41,268 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:03:41,277 INFO chat.storage - Database schema created successfully
+2026-04-28 16:03:41,277 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:03:41,277 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:03:41,278 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:03:41,278 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:03:41,278 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:03:41,278 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:03:41,278 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:03:41,278 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:03:41,278 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:03:41,278 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:03:41,278 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:03:41,278 INFO chat.app - QueryRouter initialized
+2026-04-28 16:03:41,278 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:03:41,278 INFO chat.app - ChatInterface initialized
+2026-04-28 16:03:41,278 INFO chat.app - Application initialization complete
+2026-04-28 16:03:41,285 INFO chat.session_manager - Loaded 3 sessions for org: default
+2026-04-28 16:03:41,627 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:03:41,628 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:03:41,634 INFO chat.storage - Database schema created successfully
+2026-04-28 16:03:41,635 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:03:41,635 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:03:41,635 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:03:41,635 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:03:41,635 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:03:41,635 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:03:41,635 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:03:41,635 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:03:41,635 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:03:41,635 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:03:41,635 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:03:41,636 INFO chat.app - QueryRouter initialized
+2026-04-28 16:03:41,636 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:03:41,636 INFO chat.app - ChatInterface initialized
+2026-04-28 16:03:41,636 INFO chat.app - Application initialization complete
+2026-04-28 16:03:41,639 INFO chat.session_manager - Loaded 3 sessions for org: default
+2026-04-28 16:03:46,237 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:03:46,237 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:03:46,243 INFO chat.storage - Database schema created successfully
+2026-04-28 16:03:46,244 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:03:46,244 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:03:46,244 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:03:46,244 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:03:46,244 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:03:46,244 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:03:46,244 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:03:46,244 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:03:46,244 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:03:46,244 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:03:46,244 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:03:46,244 INFO chat.app - QueryRouter initialized
+2026-04-28 16:03:46,244 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:03:46,244 INFO chat.app - ChatInterface initialized
+2026-04-28 16:03:46,244 INFO chat.app - Application initialization complete
+2026-04-28 16:03:46,256 INFO chat.session_manager - Created session: 56f90f96-7265-473f-98ed-55548d7c8cd1 for org: default
+2026-04-28 16:03:46,574 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:03:46,574 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:03:46,580 INFO chat.storage - Database schema created successfully
+2026-04-28 16:03:46,580 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:03:46,581 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:03:46,581 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:03:46,581 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:03:46,581 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:03:46,581 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:03:46,581 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:03:46,581 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:03:46,581 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:03:46,581 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:03:46,581 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:03:46,581 INFO chat.app - QueryRouter initialized
+2026-04-28 16:03:46,581 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:03:46,581 INFO chat.app - ChatInterface initialized
+2026-04-28 16:03:46,581 INFO chat.app - Application initialization complete
+2026-04-28 16:03:46,585 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:03:53,618 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:03:53,619 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:03:53,626 INFO chat.storage - Database schema created successfully
+2026-04-28 16:03:53,626 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:03:53,626 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:03:53,627 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:03:53,627 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:03:53,627 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:03:53,627 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:03:53,627 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:03:53,627 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:03:53,627 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:03:53,627 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:03:53,627 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:03:53,628 INFO chat.app - QueryRouter initialized
+2026-04-28 16:03:53,628 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:03:53,628 INFO chat.app - ChatInterface initialized
+2026-04-28 16:03:53,628 INFO chat.app - Application initialization complete
+2026-04-28 16:03:53,631 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:03:53,669 INFO chat.interface - Processing query: List all custom objects in my org...
+2026-04-28 16:03:53,670 INFO chat.interface - Getting message context...
+2026-04-28 16:03:53,670 INFO chat.interface - Processing query through router...
+2026-04-28 16:03:53,670 WARNING chat.router - Low confidence classification: intent=salesforce_org, confidence=0.62, query='List all custom objects in my org...'
+2026-04-28 16:03:53,670 INFO chat.router - Routing query to salesforce_org handler
+2026-04-28 16:03:53,670 INFO chat.handlers - Fetching Salesforce metadata (mode=mock)
+2026-04-28 16:03:53,670 INFO chat.interface - Got response from router: error=None, content_len=182
+2026-04-28 16:03:53,671 INFO chat.interface - Adding assistant message to session...
+2026-04-28 16:03:53,686 INFO chat.interface - Assistant message added successfully
+2026-04-28 16:03:53,984 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:03:53,985 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:03:53,989 INFO chat.storage - Database schema created successfully
+2026-04-28 16:03:53,990 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:03:53,990 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:03:53,990 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:03:53,990 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:03:53,990 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:03:53,990 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:03:53,990 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:03:53,990 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:03:53,990 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:03:53,990 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:03:53,990 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:03:53,990 INFO chat.app - QueryRouter initialized
+2026-04-28 16:03:53,990 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:03:53,990 INFO chat.app - ChatInterface initialized
+2026-04-28 16:03:53,990 INFO chat.app - Application initialization complete
+2026-04-28 16:03:53,993 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:15,542 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:15,543 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:15,549 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:15,549 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:15,549 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:15,549 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:15,549 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:15,549 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:15,549 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:15,549 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:15,549 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:15,549 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:15,549 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:15,550 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:15,550 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:15,550 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:15,550 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:15,550 INFO chat.app - Application initialization complete
+2026-04-28 16:04:15,552 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:19,760 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:19,760 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:19,767 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:19,767 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:19,767 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:19,767 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:19,768 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:19,768 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:19,768 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:19,768 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:19,768 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:19,768 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:19,768 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:19,768 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:19,768 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:19,768 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:19,768 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:19,768 INFO chat.app - Application initialization complete
+2026-04-28 16:04:19,771 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:24,196 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:24,197 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:24,203 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:24,203 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:24,203 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:24,204 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:24,204 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:24,204 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:24,204 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:24,204 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:24,204 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:24,204 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:24,204 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:24,204 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:24,204 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:24,205 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:24,205 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:24,205 INFO chat.app - Application initialization complete
+2026-04-28 16:04:24,208 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:24,528 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:24,529 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:24,534 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:24,534 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:24,535 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:24,535 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:24,535 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:24,535 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:24,535 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:24,535 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:24,535 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:24,535 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:24,535 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:24,535 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:24,535 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:24,535 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:24,535 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:24,535 INFO chat.app - Application initialization complete
+2026-04-28 16:04:24,538 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:28,760 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:28,761 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:28,769 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:28,769 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:28,769 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:28,769 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:28,770 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:28,770 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:28,770 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:28,770 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:28,770 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:28,770 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:28,770 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:28,770 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:28,770 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:28,770 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:28,770 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:28,770 INFO chat.app - Application initialization complete
+2026-04-28 16:04:28,774 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:28,806 INFO chat.interface - Processing query: List all custom objects in my org...
+2026-04-28 16:04:28,806 INFO chat.interface - Getting message context...
+2026-04-28 16:04:28,806 INFO chat.interface - Processing query through router...
+2026-04-28 16:04:28,806 WARNING chat.router - Low confidence classification: intent=salesforce_org, confidence=0.62, query='List all custom objects in my org...'
+2026-04-28 16:04:28,806 INFO chat.router - Routing query to salesforce_org handler
+2026-04-28 16:04:28,806 INFO chat.handlers - Fetching Salesforce metadata (mode=mock)
+2026-04-28 16:04:28,806 INFO chat.interface - Got response from router: error=None, content_len=182
+2026-04-28 16:04:28,807 INFO chat.interface - Adding assistant message to session...
+2026-04-28 16:04:28,820 INFO chat.interface - Assistant message added successfully
+2026-04-28 16:04:29,103 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:29,104 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:29,109 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:29,109 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:29,110 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:29,110 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:29,110 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:29,110 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:29,110 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:29,110 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:29,110 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:29,110 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:29,110 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:29,110 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:29,110 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:29,110 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:29,110 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:29,110 INFO chat.app - Application initialization complete
+2026-04-28 16:04:29,113 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:38,065 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:38,065 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:38,072 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:38,072 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:38,072 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:38,072 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:38,072 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:38,072 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:38,072 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:38,072 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:38,072 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:38,072 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:38,072 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:38,072 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:38,072 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:38,072 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:38,073 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:38,073 INFO chat.app - Application initialization complete
+2026-04-28 16:04:38,077 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:38,106 INFO chat.interface - Processing query: List all custom objects in my org...
+2026-04-28 16:04:38,106 INFO chat.interface - Getting message context...
+2026-04-28 16:04:38,106 INFO chat.interface - Processing query through router...
+2026-04-28 16:04:38,107 WARNING chat.router - Low confidence classification: intent=salesforce_org, confidence=0.62, query='List all custom objects in my org...'
+2026-04-28 16:04:38,107 INFO chat.router - Routing query to salesforce_org handler
+2026-04-28 16:04:38,107 INFO chat.handlers - Fetching Salesforce metadata (mode=mock)
+2026-04-28 16:04:38,107 INFO chat.interface - Got response from router: error=None, content_len=182
+2026-04-28 16:04:38,109 INFO chat.interface - Adding assistant message to session...
+2026-04-28 16:04:38,125 INFO chat.interface - Assistant message added successfully
+2026-04-28 16:04:38,409 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:38,409 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:38,415 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:38,415 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:38,415 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:38,416 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:38,416 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:38,416 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:38,416 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:38,416 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:38,416 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:38,416 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:38,416 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:38,416 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:38,416 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:38,416 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:38,416 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:38,416 INFO chat.app - Application initialization complete
+2026-04-28 16:04:38,419 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:42,489 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:42,490 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:42,495 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:42,495 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:42,495 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:42,496 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:42,496 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:42,496 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:42,496 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:42,496 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:42,496 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:42,496 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:42,496 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:42,496 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:42,496 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:42,496 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:42,496 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:42,497 INFO chat.app - Application initialization complete
+2026-04-28 16:04:42,499 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:42,796 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:42,798 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:42,803 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:42,803 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:42,803 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:42,803 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:42,803 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:42,803 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:42,803 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:42,803 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:42,803 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:42,803 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:42,803 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:42,804 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:42,804 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:42,804 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:42,804 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:42,804 INFO chat.app - Application initialization complete
+2026-04-28 16:04:42,806 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:44,341 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:44,342 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:44,347 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:44,347 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:44,347 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:44,348 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:44,348 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:44,348 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:44,348 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:44,348 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:44,348 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:44,348 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:44,348 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:44,348 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:44,348 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:44,348 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:44,348 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:44,348 INFO chat.app - Application initialization complete
+2026-04-28 16:04:44,352 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:44,625 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:44,627 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:44,631 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:44,631 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:44,632 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:44,632 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:44,632 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:44,632 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:44,632 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:44,632 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:44,632 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:44,632 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:44,632 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:44,632 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:44,632 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:44,632 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:44,632 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:44,632 INFO chat.app - Application initialization complete
+2026-04-28 16:04:44,635 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:49,873 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:49,873 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:49,884 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:49,884 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:49,884 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:49,885 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:49,885 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:49,885 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:49,885 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:49,885 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:49,885 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:49,885 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:49,885 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:49,885 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:49,886 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:49,886 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:49,886 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:49,886 INFO chat.app - Application initialization complete
+2026-04-28 16:04:49,893 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:50,319 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:50,319 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:50,326 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:50,326 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:50,326 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:50,327 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:50,327 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:50,327 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:50,327 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:50,327 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:50,327 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:50,327 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:50,327 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:50,327 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:50,327 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:50,327 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:50,327 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:50,328 INFO chat.app - Application initialization complete
+2026-04-28 16:04:50,333 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:50,894 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:50,894 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:50,900 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:50,900 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:50,900 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:50,900 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:50,900 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:50,900 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:50,901 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:50,901 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:50,901 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:50,901 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:50,901 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:50,901 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:50,901 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:50,901 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:50,901 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:50,901 INFO chat.app - Application initialization complete
+2026-04-28 16:04:50,903 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:04:51,169 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:04:51,170 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:04:51,176 INFO chat.storage - Database schema created successfully
+2026-04-28 16:04:51,176 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:04:51,176 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:04:51,176 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:04:51,176 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:04:51,176 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:04:51,176 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:04:51,176 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:04:51,176 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:04:51,176 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:04:51,176 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:04:51,176 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:04:51,177 INFO chat.app - QueryRouter initialized
+2026-04-28 16:04:51,177 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:04:51,177 INFO chat.app - ChatInterface initialized
+2026-04-28 16:04:51,177 INFO chat.app - Application initialization complete
+2026-04-28 16:04:51,179 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:06:43,903 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:06:43,906 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:06:43,917 INFO chat.storage - Database schema created successfully
+2026-04-28 16:06:43,917 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:06:43,917 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:06:43,918 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:06:43,918 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:06:43,918 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:06:43,918 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:06:43,918 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:06:43,918 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:06:43,918 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:06:43,918 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:06:43,919 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:06:43,919 INFO chat.app - QueryRouter initialized
+2026-04-28 16:06:43,919 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:06:43,919 INFO chat.app - ChatInterface initialized
+2026-04-28 16:06:43,919 INFO chat.app - Application initialization complete
+2026-04-28 16:06:43,932 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:06:43,992 INFO chat.interface - Processing query: Give me list of objects form org...
+2026-04-28 16:06:43,993 INFO chat.interface - Getting message context...
+2026-04-28 16:06:43,993 INFO chat.interface - Processing query through router...
+2026-04-28 16:06:43,994 WARNING chat.router - Low confidence classification: intent=general_qa, confidence=0.50, query='Give me list of objects form org...'
+2026-04-28 16:06:43,994 INFO chat.router - Routing query to general_qa handler
+2026-04-28 16:06:43,994 INFO chat.handlers - Processing general Q&A query
+2026-04-28 16:06:43,995 ERROR chat.handlers - General Q&A failed: module 'shared_tools.llm_client' has no attribute 'generate'
+Traceback (most recent call last):
+  File "C:\Users\Trupti_K\Downloads\MultiAgent\MultiAgent\multi_agent_salesforce\chat\handlers.py", line 351, in handle
+    response = llm_client.generate(prompt)
+               ^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'shared_tools.llm_client' has no attribute 'generate'
+2026-04-28 16:06:44,002 INFO chat.interface - Got response from router: error=Failed to generate response: module 'shared_tools.llm_client' has no attribute 'generate', content_len=0
+2026-04-28 16:06:44,011 INFO chat.interface - Adding assistant message to session...
+2026-04-28 16:06:44,038 INFO chat.interface - Assistant message added successfully
+2026-04-28 16:06:44,948 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:06:44,949 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:06:44,954 INFO chat.storage - Database schema created successfully
+2026-04-28 16:06:44,955 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:06:44,955 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:06:44,955 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:06:44,956 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:06:44,956 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:06:44,956 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:06:44,956 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:06:44,956 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:06:44,956 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:06:44,956 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:06:44,956 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:06:44,956 INFO chat.app - QueryRouter initialized
+2026-04-28 16:06:44,957 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:06:44,957 INFO chat.app - ChatInterface initialized
+2026-04-28 16:06:44,957 INFO chat.app - Application initialization complete
+2026-04-28 16:06:44,964 INFO chat.session_manager - Loaded 4 sessions for org: default
+2026-04-28 16:07:15,208 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:07:15,209 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:07:15,259 INFO chat.storage - Database schema created successfully
+2026-04-28 16:07:15,259 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:07:15,260 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:07:15,260 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:07:15,260 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:07:15,260 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:07:15,260 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:07:15,260 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:07:15,260 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:07:15,260 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:07:15,260 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:07:15,260 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:07:15,260 INFO chat.app - QueryRouter initialized
+2026-04-28 16:07:15,260 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:07:15,260 INFO chat.app - ChatInterface initialized
+2026-04-28 16:07:15,261 INFO chat.app - Application initialization complete
+2026-04-28 16:07:15,322 INFO chat.session_manager - Created session: 2e4a7a3a-4ecb-48a3-8a2f-3266b19a7515 for org: default
+2026-04-28 16:07:16,155 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:07:16,157 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:07:16,163 INFO chat.storage - Database schema created successfully
+2026-04-28 16:07:16,163 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:07:16,163 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:07:16,164 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:07:16,164 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:07:16,164 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:07:16,164 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:07:16,164 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:07:16,164 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:07:16,164 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:07:16,164 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:07:16,164 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:07:16,164 INFO chat.app - QueryRouter initialized
+2026-04-28 16:07:16,164 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:07:16,164 INFO chat.app - ChatInterface initialized
+2026-04-28 16:07:16,164 INFO chat.app - Application initialization complete
+2026-04-28 16:07:16,168 INFO chat.session_manager - Loaded 5 sessions for org: default
+2026-04-28 16:07:37,655 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:07:37,656 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:07:37,663 INFO chat.storage - Database schema created successfully
+2026-04-28 16:07:37,663 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:07:37,663 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:07:37,663 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:07:37,663 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:07:37,663 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:07:37,663 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:07:37,663 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:07:37,663 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:07:37,663 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:07:37,664 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:07:37,664 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:07:37,664 INFO chat.app - QueryRouter initialized
+2026-04-28 16:07:37,664 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:07:37,664 INFO chat.app - ChatInterface initialized
+2026-04-28 16:07:37,664 INFO chat.app - Application initialization complete
+2026-04-28 16:07:37,667 INFO chat.session_manager - Loaded 5 sessions for org: default
+2026-04-28 16:07:37,697 INFO chat.interface - Processing query: Give me list of LWC components from my org...
+2026-04-28 16:07:37,697 INFO chat.interface - Getting message context...
+2026-04-28 16:07:37,697 INFO chat.interface - Processing query through router...
+2026-04-28 16:07:37,698 WARNING chat.router - Low confidence classification: intent=general_qa, confidence=0.50, query='Give me list of LWC components from my org...'
+2026-04-28 16:07:37,698 INFO chat.router - Routing query to general_qa handler
+2026-04-28 16:07:37,698 INFO chat.handlers - Processing general Q&A query
+2026-04-28 16:07:37,698 ERROR chat.handlers - General Q&A failed: module 'shared_tools.llm_client' has no attribute 'generate'
+Traceback (most recent call last):
+  File "C:\Users\Trupti_K\Downloads\MultiAgent\MultiAgent\multi_agent_salesforce\chat\handlers.py", line 351, in handle
+    response = llm_client.generate(prompt)
+               ^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'shared_tools.llm_client' has no attribute 'generate'
+2026-04-28 16:07:37,699 INFO chat.interface - Got response from router: error=Failed to generate response: module 'shared_tools.llm_client' has no attribute 'generate', content_len=0
+2026-04-28 16:07:37,703 INFO chat.interface - Adding assistant message to session...
+2026-04-28 16:07:37,718 INFO chat.interface - Assistant message added successfully
+2026-04-28 16:07:38,055 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:07:38,055 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:07:38,061 INFO chat.storage - Database schema created successfully
+2026-04-28 16:07:38,061 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:07:38,061 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:07:38,062 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:07:38,062 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:07:38,062 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:07:38,062 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:07:38,062 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:07:38,062 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:07:38,062 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:07:38,062 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:07:38,062 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:07:38,062 INFO chat.app - QueryRouter initialized
+2026-04-28 16:07:38,062 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:07:38,062 INFO chat.app - ChatInterface initialized
+2026-04-28 16:07:38,062 INFO chat.app - Application initialization complete
+2026-04-28 16:07:38,065 INFO chat.session_manager - Loaded 5 sessions for org: default
+2026-04-28 16:08:26,024 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:08:26,025 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:08:26,033 INFO chat.storage - Database schema created successfully
+2026-04-28 16:08:26,033 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:08:26,033 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:08:26,033 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:08:26,033 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:08:26,033 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:08:26,033 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:08:26,034 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:08:26,034 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:08:26,034 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:08:26,034 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:08:26,034 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:08:26,034 INFO chat.app - QueryRouter initialized
+2026-04-28 16:08:26,034 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:08:26,034 INFO chat.app - ChatInterface initialized
+2026-04-28 16:08:26,034 INFO chat.app - Application initialization complete
+2026-04-28 16:08:26,038 INFO chat.session_manager - Loaded 5 sessions for org: default
+2026-04-28 16:08:26,376 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:08:26,377 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:08:26,383 INFO chat.storage - Database schema created successfully
+2026-04-28 16:08:26,384 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:08:26,384 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:08:26,384 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:08:26,384 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:08:26,384 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:08:26,384 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:08:26,384 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:08:26,384 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:08:26,384 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:08:26,384 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:08:26,384 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:08:26,384 INFO chat.app - QueryRouter initialized
+2026-04-28 16:08:26,384 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:08:26,384 INFO chat.app - ChatInterface initialized
+2026-04-28 16:08:26,384 INFO chat.app - Application initialization complete
+2026-04-28 16:08:26,388 INFO chat.session_manager - Loaded 5 sessions for org: default
+2026-04-28 16:08:27,933 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:08:27,934 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:08:27,941 INFO chat.storage - Database schema created successfully
+2026-04-28 16:08:27,941 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:08:27,941 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:08:27,942 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:08:27,942 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:08:27,942 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:08:27,942 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:08:27,942 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:08:27,942 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:08:27,942 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:08:27,942 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:08:27,942 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:08:27,942 INFO chat.app - QueryRouter initialized
+2026-04-28 16:08:27,942 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:08:27,942 INFO chat.app - ChatInterface initialized
+2026-04-28 16:08:27,942 INFO chat.app - Application initialization complete
+2026-04-28 16:08:27,944 INFO chat.session_manager - Loaded 5 sessions for org: default
+2026-04-28 16:08:28,230 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:08:28,231 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:08:28,237 INFO chat.storage - Database schema created successfully
+2026-04-28 16:08:28,238 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:08:28,238 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:08:28,238 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:08:28,238 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:08:28,238 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:08:28,238 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:08:28,238 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:08:28,238 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:08:28,238 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:08:28,238 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:08:28,238 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:08:28,238 INFO chat.app - QueryRouter initialized
+2026-04-28 16:08:28,239 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:08:28,239 INFO chat.app - ChatInterface initialized
+2026-04-28 16:08:28,239 INFO chat.app - Application initialization complete
+2026-04-28 16:08:28,243 INFO chat.session_manager - Loaded 5 sessions for org: default
+2026-04-28 16:08:29,102 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:08:29,103 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:08:29,110 INFO chat.storage - Database schema created successfully
+2026-04-28 16:08:29,110 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:08:29,110 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:08:29,110 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:08:29,111 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:08:29,111 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:08:29,111 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:08:29,111 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:08:29,111 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:08:29,111 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:08:29,111 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:08:29,111 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:08:29,111 INFO chat.app - QueryRouter initialized
+2026-04-28 16:08:29,111 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:08:29,111 INFO chat.app - ChatInterface initialized
+2026-04-28 16:08:29,111 INFO chat.app - Application initialization complete
+2026-04-28 16:08:29,115 INFO chat.session_manager - Loaded 5 sessions for org: default
+2026-04-28 16:08:29,419 INFO chat.app - Initializing Unified Intelligent Chat application
+2026-04-28 16:08:29,420 INFO chat.app - Database already exists: data/chat_history.db
+2026-04-28 16:08:29,426 INFO chat.storage - Database schema created successfully
+2026-04-28 16:08:29,426 INFO chat.storage - ChatHistoryStore initialized: data\chat_history.db
+2026-04-28 16:08:29,426 INFO chat.app - ChatHistoryStore initialized
+2026-04-28 16:08:29,426 INFO chat.storage - Cleaned up 0 old sessions (older than 30 days)
+2026-04-28 16:08:29,426 INFO chat.session_manager - ChatSessionManager initialized
+2026-04-28 16:08:29,426 INFO chat.app - ChatSessionManager initialized
+2026-04-28 16:08:29,426 INFO chat.handlers - SalesforceMetadataHandler initialized (mode=mock)
+2026-04-28 16:08:29,426 INFO chat.handlers - RequirementAnalysisHandler initialized
+2026-04-28 16:08:29,427 INFO chat.handlers - KnowledgeBaseHandler initialized
+2026-04-28 16:08:29,427 INFO chat.handlers - GeneralQAHandler initialized
+2026-04-28 16:08:29,427 INFO chat.app - Initialized 4 handlers
+2026-04-28 16:08:29,427 INFO chat.router - QueryRouter initialized with 4 handlers
+2026-04-28 16:08:29,427 INFO chat.app - QueryRouter initialized
+2026-04-28 16:08:29,427 INFO chat.interface - ChatInterface initialized
+2026-04-28 16:08:29,427 INFO chat.app - ChatInterface initialized
+2026-04-28 16:08:29,427 INFO chat.app - Application initialization complete
+2026-04-28 16:08:29,429 INFO chat.session_manager - Loaded 5 sessions for org: default

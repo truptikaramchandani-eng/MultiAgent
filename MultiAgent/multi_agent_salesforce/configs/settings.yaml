@@ -1,0 +1,163 @@
+# Multi-Org RAG Parallel Multi-Agent System Configuration
+
+# LLM Configuration
+llm:
+  model: "gemini-1.5-flash"  # LLM model for agent responses
+  temperature: 0.7
+  max_tokens: 2048
+  timeout: 30  # seconds
+
+# Embedding Configuration
+embedding:
+  model: "sentence-transformers/all-MiniLM-L6-v2"  # 384 dimensions
+  batch_size: 32
+  normalize: true
+
+# RAG Configuration
+rag:
+  chunk_size: 750  # tokens (500-1000 range)
+  overlap_size: 100  # tokens
+  similarity_threshold: 0.7  # minimum similarity score for retrieval
+  top_k: 5  # number of results to retrieve
+  max_context_tokens: 5000
+
+# Session Configuration
+session:
+  max_sessions: 10  # maximum concurrent sessions
+  session_timeout: 1800  # seconds (30 minutes)
+  max_messages_per_session: 1000
+
+# Orchestrator Configuration
+orchestrator:
+  task_timeout: 60  # seconds
+  max_pending_tasks: 100
+  worker_threads: 10
+
+# Multi-Org Configuration
+multi_org:
+  max_orgs: 5  # maximum number of connected orgs
+  metadata_cache_ttl: 3600  # seconds (1 hour)
+  connection_timeout: 30  # seconds
+
+# Vector Database Configuration
+vector_db:
+  type: "chromadb"
+  persist_directory: "knowledge_base/vector_store"
+  collection_name: "salesforce_knowledge"
+  distance_metric: "cosine"
+
+# Memory Configuration
+memory:
+  persist_directory: "memory/sessions"
+  auto_save: true
+  save_interval: 1  # seconds
+  cleanup_days: 90  # days to keep old sessions
+
+# Logging Configuration
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  log_directory: "logs"
+  max_file_size: 104857600  # 100MB in bytes
+  backup_count: 5
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  
+  # Component-specific logging
+  components:
+    orchestrator:
+      level: "INFO"
+      file: "orchestrator.log"
+    
+    agents:
+      level: "INFO"
+      file: "agent.log"
+    
+    multi_org:
+      level: "INFO"
+      file: "multi_org.log"
+    
+    rag:
+      level: "INFO"
+      file: "rag.log"
+    
+    memory:
+      level: "INFO"
+      file: "memory.log"
+    
+    guardrails:
+      level: "INFO"
+      file: "guardrails.log"
+    
+    errors:
+      level: "ERROR"
+      file: "error.log"
+
+# Guardrails Configuration
+guardrails:
+  enabled: true
+  classification_timeout: 0.2  # seconds (200ms)
+  salesforce_keywords:
+    - "salesforce"
+    - "apex"
+    - "lightning"
+    - "lwc"
+    - "flow"
+    - "soql"
+    - "sosl"
+    - "visualforce"
+    - "aura"
+    - "trigger"
+    - "object"
+    - "field"
+    - "record"
+    - "org"
+    - "sandbox"
+    - "production"
+  
+  non_salesforce_keywords:
+    - "java backend"
+    - "spring boot"
+    - "mysql"
+    - "postgresql"
+    - "mongodb"
+    - "react native"
+    - "angular"
+    - "vue"
+
+# Performance Configuration
+performance:
+  enable_caching: true
+  cache_ttl: 3600  # seconds
+  max_cache_size: 1000  # entries
+  connection_pool_size: 10
+
+# Security Configuration
+security:
+  encryption_algorithm: "AES-256"
+  credentials_file: "multi_org/credentials.enc"
+  rate_limit_per_minute: 100
+  session_timeout: 1800  # seconds
+
+# PDF Ingestion Configuration
+pdf_ingestion:
+  raw_pdfs_directory: "knowledge_base/raw_pdfs"
+  supported_formats: ["pdf"]
+  use_ocr: false  # enable OCR for image-based PDFs
+  ocr_language: "eng"
+  max_file_size: 52428800  # 50MB in bytes
+
+# UI Configuration
+ui:
+  theme: "dark"
+  color_palette:
+    primary_background: "#091413"
+    sidebar_cards: "#285A48"
+    buttons_highlights: "#408A71"
+    text_accent: "#B0E4CC"
+  
+  layout:
+    min_width: 1280
+    max_width: 3840
+    sidebar_width: 250
+    right_sidebar_width: 300
+  
+  refresh_interval: 500  # milliseconds for progress updates

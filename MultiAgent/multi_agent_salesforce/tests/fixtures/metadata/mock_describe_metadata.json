@@ -1,0 +1,235 @@
+{
+  "metadataObjects": [
+    {
+      "xmlName": "ApexClass",
+      "directoryName": "classes",
+      "suffix": "cls",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "ApexTrigger",
+      "directoryName": "triggers", 
+      "suffix": "trigger",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "Flow",
+      "directoryName": "flows",
+      "suffix": "flow",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "LightningComponentBundle",
+      "directoryName": "lwc",
+      "suffix": "",
+      "inFolder": true,
+      "childXmlNames": ["LightningComponentResource"]
+    },
+    {
+      "xmlName": "AuraDefinitionBundle",
+      "directoryName": "aura",
+      "suffix": "",
+      "inFolder": true,
+      "childXmlNames": ["AuraDefinition"]
+    },
+    {
+      "xmlName": "ApexPage",
+      "directoryName": "pages",
+      "suffix": "page",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "ValidationRule",
+      "directoryName": "objects",
+      "suffix": "",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "WorkflowRule",
+      "directoryName": "workflows",
+      "suffix": "workflow",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "CustomLabel",
+      "directoryName": "labels",
+      "suffix": "labels",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "EmailTemplate",
+      "directoryName": "email",
+      "suffix": "email",
+      "inFolder": true,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "StaticResource",
+      "directoryName": "staticresources",
+      "suffix": "resource",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "CustomApplication",
+      "directoryName": "applications",
+      "suffix": "app",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "CustomTab",
+      "directoryName": "tabs",
+      "suffix": "tab",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "CustomObject",
+      "directoryName": "objects",
+      "suffix": "object",
+      "inFolder": false,
+      "childXmlNames": ["CustomField", "ValidationRule", "WorkflowRule"]
+    },
+    {
+      "xmlName": "CustomField",
+      "directoryName": "objects",
+      "suffix": "",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "ProcessDefinition",
+      "directoryName": "processes",
+      "suffix": "",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "PlatformEventChannel",
+      "directoryName": "platformEventChannels",
+      "suffix": "platformEventChannel",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "ConnectedApp",
+      "directoryName": "connectedApps",
+      "suffix": "connectedApp",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "RemoteSiteSetting",
+      "directoryName": "remoteSiteSettings",
+      "suffix": "remoteSite",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "NamedCredential",
+      "directoryName": "namedCredentials",
+      "suffix": "namedCredential",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "CustomPermission",
+      "directoryName": "customPermissions",
+      "suffix": "customPermission",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "Queue",
+      "directoryName": "queues",
+      "suffix": "queue",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "SharingRules",
+      "directoryName": "sharingRules",
+      "suffix": "sharingRules",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "DuplicateRule",
+      "directoryName": "duplicateRules",
+      "suffix": "duplicateRule",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "MatchingRule",
+      "directoryName": "matchingRules",
+      "suffix": "matchingRule",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "Report",
+      "directoryName": "reports",
+      "suffix": "report",
+      "inFolder": true,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "Dashboard",
+      "directoryName": "dashboards",
+      "suffix": "dashboard",
+      "inFolder": true,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "Layout",
+      "directoryName": "layouts",
+      "suffix": "layout",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "RecordType",
+      "directoryName": "objects",
+      "suffix": "",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "PermissionSet",
+      "directoryName": "permissionsets",
+      "suffix": "permissionset",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "Profile",
+      "directoryName": "profiles",
+      "suffix": "profile",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "CustomSettings",
+      "directoryName": "objects",
+      "suffix": "object",
+      "inFolder": false,
+      "childXmlNames": []
+    },
+    {
+      "xmlName": "CustomMetadata",
+      "directoryName": "customMetadata",
+      "suffix": "md",
+      "inFolder": false,
+      "childXmlNames": []
+    }
+  ]
+}

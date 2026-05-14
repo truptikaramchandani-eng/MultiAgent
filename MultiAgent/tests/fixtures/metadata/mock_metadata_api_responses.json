@@ -1,0 +1,210 @@
+{
+  "ValidationRule": [
+    {
+      "fullName": "Account.Account_Name_Required",
+      "active": true,
+      "description": "Ensures account name is not empty",
+      "errorConditionFormula": "ISBLANK(Name)",
+      "errorMessage": "Account name is required",
+      "errorDisplayField": "Name",
+      "createdDate": "2024-01-15T10:30:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-20T14:45:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    },
+    {
+      "fullName": "Contact.Contact_Email_Format",
+      "active": true,
+      "description": "Validates email format for contacts",
+      "errorConditionFormula": "NOT(REGEX(Email, \"^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$\"))",
+      "errorMessage": "Please enter a valid email address",
+      "errorDisplayField": "Email",
+      "createdDate": "2024-01-10T09:15:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-18T16:20:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    },
+    {
+      "fullName": "Opportunity.Opportunity_Amount_Positive",
+      "active": true,
+      "description": "Ensures opportunity amount is positive",
+      "errorConditionFormula": "Amount <= 0",
+      "errorMessage": "Opportunity amount must be greater than zero",
+      "errorDisplayField": "Amount",
+      "createdDate": "2024-01-05T11:45:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-22T13:10:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    }
+  ],
+  "WorkflowRule": [
+    {
+      "fullName": "Account.Account_Update_Notification",
+      "active": true,
+      "description": "Sends notification when account is updated",
+      "triggerType": "onAllChanges",
+      "criteriaItems": [
+        {
+          "field": "Account.Type",
+          "operation": "notEqual",
+          "value": null
+        }
+      ],
+      "createdDate": "2024-01-12T08:20:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-19T12:30:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    },
+    {
+      "fullName": "Contact.Contact_Welcome_Email",
+      "active": true,
+      "description": "Sends welcome email to new contacts",
+      "triggerType": "onCreateOnly",
+      "criteriaItems": [
+        {
+          "field": "Contact.Email",
+          "operation": "notEqual",
+          "value": null
+        }
+      ],
+      "createdDate": "2024-01-08T14:15:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-21T10:45:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    },
+    {
+      "fullName": "Opportunity.Opportunity_Stage_Update",
+      "active": true,
+      "description": "Updates opportunity fields when stage changes",
+      "triggerType": "onAllChanges",
+      "criteriaItems": [
+        {
+          "field": "Opportunity.StageName",
+          "operation": "notEqual",
+          "value": "Prospecting"
+        }
+      ],
+      "createdDate": "2024-01-03T16:30:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-17T09:20:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    }
+  ],
+  "CustomLabel": [
+    {
+      "fullName": "Account_Error_Message",
+      "language": "en_US",
+      "protected": false,
+      "shortDescription": "Error message for account validation",
+      "value": "Please provide all required account information",
+      "categories": "Account,Validation",
+      "createdDate": "2024-01-15T10:30:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-20T14:45:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    },
+    {
+      "fullName": "Contact_Success_Message",
+      "language": "en_US",
+      "protected": false,
+      "shortDescription": "Success message for contact creation",
+      "value": "Contact has been successfully created",
+      "categories": "Contact,Success",
+      "createdDate": "2024-01-10T09:15:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-18T16:20:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    },
+    {
+      "fullName": "Opportunity_Warning_Message",
+      "language": "en_US",
+      "protected": false,
+      "shortDescription": "Warning message for opportunity processing",
+      "value": "This opportunity requires manager approval",
+      "categories": "Opportunity,Warning",
+      "createdDate": "2024-01-05T11:45:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-22T13:10:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    }
+  ],
+  "EmailTemplate": [
+    {
+      "fullName": "Account_Welcome_Template",
+      "name": "Account Welcome Template",
+      "description": "Welcome email template for new accounts",
+      "subject": "Welcome to our platform!",
+      "type": "text",
+      "uiType": "Aloha",
+      "available": true,
+      "encodingKey": "UTF-8",
+      "createdDate": "2024-01-12T08:20:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-19T12:30:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    },
+    {
+      "fullName": "Contact_Notification_Template",
+      "name": "Contact Notification Template",
+      "description": "Notification template for contact updates",
+      "subject": "Your contact information has been updated",
+      "type": "html",
+      "uiType": "Aloha",
+      "available": true,
+      "encodingKey": "UTF-8",
+      "createdDate": "2024-01-08T14:15:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-21T10:45:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    },
+    {
+      "fullName": "Opportunity_Alert_Template",
+      "name": "Opportunity Alert Template",
+      "description": "Alert template for opportunity milestones",
+      "subject": "Opportunity milestone reached",
+      "type": "html",
+      "uiType": "Aloha",
+      "available": true,
+      "encodingKey": "UTF-8",
+      "createdDate": "2024-01-03T16:30:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-17T09:20:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    }
+  ],
+  "PlatformEventChannel": [
+    {
+      "fullName": "Account_Event__e",
+      "label": "Account Event",
+      "description": "Platform event for account changes",
+      "eventType": "HighVolume",
+      "channelType": "event",
+      "createdDate": "2024-01-15T10:30:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-20T14:45:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    },
+    {
+      "fullName": "Contact_Event__e",
+      "label": "Contact Event",
+      "description": "Platform event for contact changes",
+      "eventType": "StandardVolume",
+      "channelType": "event",
+      "createdDate": "2024-01-10T09:15:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-18T16:20:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    },
+    {
+      "fullName": "Opportunity_Event__e",
+      "label": "Opportunity Event",
+      "description": "Platform event for opportunity changes",
+      "eventType": "StandardVolume",
+      "channelType": "event",
+      "createdDate": "2024-01-05T11:45:00.000+0000",
+      "createdByName": "System Administrator",
+      "lastModifiedDate": "2024-01-22T13:10:00.000+0000",
+      "lastModifiedByName": "System Administrator"
+    }
+  ]
+}
